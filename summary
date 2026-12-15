@@ -1,0 +1,9 @@
+  OpenVAS Vulnerability Assessment :
+
+This task focuses on identifying security vulnerabilities in a Windows 11 system using OpenVAS (Greenbone Vulnerability Management). The assessment was performed in a virtual lab environment using Kali Linux.
+
+The scan was conducted against the target IP address `192.168.0.105`. The project includes vulnerability scanning, host and service detection, scan results analysis, severity classification, and security recommendations.
+
+Tools Used:  Kali Linux, OpenVAS, VMware Workstation.
+
+Objective: To identify potential security weaknesses and understand how vulnerability assessment helps improve system security.
